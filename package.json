@@ -1,7 +1,7 @@
 {
   "name": "simple-workers",
   "private": true,
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "check": "biome check .",
     "check:ci": "biome ci .",
